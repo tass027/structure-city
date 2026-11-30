@@ -4,141 +4,191 @@
 
 <br>
 
-![Design Patterns](https://img.shields.io/badge/Design%20Patterns-Structurels-7c3aed?style=flat-square)
-![GL & AGL](https://img.shields.io/badge/Cours-GL%20%26%20AGL-a855f7?style=flat-square)
-![Patrons](https://img.shields.io/badge/Patrons-7-d946ef?style=flat-square)
-![Vercel](https://img.shields.io/badge/D%C3%A9ploy%C3%A9%20sur-Vercel-ec4899?style=flat-square&logo=vercel&logoColor=white)
-![Langue](https://img.shields.io/badge/Langue-Fran%C3%A7ais-7c3aed?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-7c3aed?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-a855f7?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-d946ef?style=flat-square&logo=javascript&logoColor=white)
+![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-ec4899?style=flat-square&logo=vercel&logoColor=white)
 
-**Apprendre les patrons de structure en suivant 7 histoires, une par bâtiment de la ville.**
+**Learn the 7 structural design patterns by exploring a city, one story at a time.**
 
-[Aperçu](#aperçu) · [Les 7 patrons](#les-7-patrons-de-structure) · [Fonctionnalités](#fonctionnalités) · [Installation](#installation) · [Applications](#pourquoi-ce-projet) · [Équipe](#équipe)
+[Overview](#overview) · [The 7 patterns](#the-7-structural-patterns) · [How it works](#how-it-works) · [Installation](#installation) · [Applications](#applications) · [Team](#team)
 
-### 👉 [Visiter Structure City](https://structure-city.vercel.app/)
+### 👉 [Visit Structure City](https://structure-city.vercel.app/)
 
 </div>
 
 ---
 
-## Aperçu
+## Overview
 
-Structure City est un **site web narratif et interactif** créé en cours de **GL & AGL**. Chaque patron de structure (design pattern structurel) devient une petite histoire dans une ville : on retient le pattern parce qu'on se souvient de son histoire, pas parce qu'on a appris sa définition par cœur.
+Structure City is an interactive, story-driven website built during the **GL & AGL** course. Each structural design pattern becomes a short story set in a city, so you remember the pattern because you remember its story, not because you memorised a definition.
 
-**Problème.** Les design patterns sont souvent présentés avec des diagrammes UML et des définitions abstraites, difficiles à retenir et à distinguer les uns des autres.
+**Problem.** Design patterns are usually taught through abstract definitions and UML diagrams, which makes them hard to remember and easy to confuse with each other.
 
-**Solution.** Un parcours créatif où chaque patron est raconté comme une histoire, avec une intro animée, du son et un mode plein écran.
-
-<div align="center">
-
-<img src="assets/city-map.png" alt="La carte de Structure City : 7 bâtiments, 7 patrons" width="100%">
-
-<!-- Ajoute ici une capture d'écran du site (assets/preview.png) :
-<img src="assets/preview.png" alt="Aperçu de Structure City" width="100%">
--->
-
-</div>
-
-## Les 7 patrons de structure
+**Solution.** A creative, narrative learning path: 7 stories for 7 patterns, with an animated intro, sound and a fullscreen mode. The site is written in French.
 
 <div align="center">
 
-<img src="assets/patterns-grid.png" alt="Les 7 patrons de structure en schémas" width="100%">
+<img src="assets/city-map.png" alt="The Structure City map: 7 buildings, 7 patterns" width="100%">
 
 </div>
 
-| | Patron | En une phrase |
-|---|---|---|
-| 🔌 | **Adapter** | Fait collaborer deux interfaces incompatibles |
-| 🌉 | **Bridge** | Sépare l'abstraction de son implémentation pour les faire évoluer indépendamment |
-| 🌳 | **Composite** | Traite un objet seul et un groupe d'objets de la même façon (structure en arbre) |
-| 🎁 | **Decorator** | Ajoute des comportements à un objet dynamiquement, sans modifier sa classe |
-| 🏛️ | **Facade** | Fournit une interface simple devant un sous-système complexe |
-| 🪶 | **Flyweight** | Partage les parties communes de nombreux objets pour économiser la mémoire |
-| 🛡️ | **Proxy** | Représente un autre objet pour en contrôler l'accès |
+## Screenshots
 
-## Fonctionnalités
+<div align="center">
 
-| Fonctionnalité | Description |
+<img src="assets/screenshot-intro.png" alt="Structure City: animated intro" width="48%">
+<img src="assets/screenshot-story-1.png" alt="Structure City: a pattern story" width="48%">
+<img src="assets/screenshot-story-2.png" alt="Structure City: another pattern story" width="48%">
+<img src="assets/screenshot-fullscreen.png" alt="Structure City in fullscreen mode" width="48%">
+
+</div>
+
+### Features
+
+| Feature | Description |
 |---|---|
-| 7 histoires | Une histoire courte par patron de structure |
-| Intro animée | Une introduction pour poser l'ambiance, avec un bouton « Passer l'intro » |
-| Plein écran | Mode immersif en un clic |
-| Son | Ambiance sonore activable ou désactivable |
-| Accessible en ligne | Aucune installation : un lien suffit |
+| 7 stories | One short story for each structural pattern |
+| Animated intro | Sets the mood, with a "Skip the intro" button |
+| Fullscreen mode | Immersive experience in one click |
+| Sound | Ambient sound that can be switched on or off |
+| Zero install | Runs in the browser, a link is enough |
 
-## Comment ça marche
+## The 7 structural patterns
 
 <div align="center">
 
-<img src="assets/journey.png" alt="Parcours : accueil, intro animée, 7 histoires, mémorisation" width="100%">
+<img src="assets/patterns-grid.png" alt="The 7 structural patterns in diagrams" width="100%">
 
 </div>
 
-1. **Commencer l'histoire** depuis l'écran d'accueil (ou passer l'intro).
-2. Parcourir les **7 histoires**, une par patron.
-3. Retenir le patron grâce à l'histoire qui l'illustre.
-
-## Technologies
-
-| Technologie | Rôle |
+| Pattern | In one sentence |
 |---|---|
-| Vercel | Hébergement et déploiement continu |
-<!-- Ajoute ici ton stack, par exemple : HTML / CSS / JavaScript, React... -->
+| **Adapter** | Makes two incompatible interfaces work together |
+| **Bridge** | Separates an abstraction from its implementation so both can evolve independently |
+| **Composite** | Treats a single object and a group of objects the same way (tree structure) |
+| **Decorator** | Adds behavior to an object dynamically, without changing its class |
+| **Facade** | Provides a simple interface in front of a complex subsystem |
+| **Flyweight** | Shares the common parts of many objects to save memory |
+| **Proxy** | Stands in for another object to control access to it |
+
+## How it works
+
+<div align="center">
+
+<img src="assets/journey.png" alt="Journey: home, animated intro, 7 stories, remember the pattern" width="100%">
+
+</div>
+
+1. Click **Start the story** on the home screen (or skip the intro).
+2. Follow the **7 stories**, one for each pattern.
+3. Remember each pattern through the story that illustrates it.
+
+### Technologies
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure |
+| CSS3 | Styling and animations |
+| JavaScript | Story navigation, intro and sound |
+| [Vercel](https://vercel.com) | Hosting and continuous deployment |
 
 ## Installation
 
+**Prerequisites**
+
+- A modern web browser
+- Git (to clone the repository)
+
 ```bash
-# Cloner le dépôt
+# Clone the repository
 git clone https://github.com/tass027/structure-city.git
 cd structure-city
 ```
 
-Ouvre ensuite `index.html` dans ton navigateur.
+Then open `index.html` in your browser. No build step or dependencies are required.
 
-> Si le projet utilise Node.js : `npm install` puis `npm run dev`.
+## Usage
 
-## Pourquoi ce projet
+- Open the live site: https://structure-city.vercel.app/
+- Click **Start the story** to begin, or **Skip the intro** to go straight to the content.
+- Use the **Fullscreen** button for the best experience.
+- Toggle **Sound** on or off at any time.
 
-| Domaine | Intérêt |
+## Project structure
+
+```
+structure-city/
+├── assets/            # README graphics
+├── index.html         # The whole website (HTML, CSS and JavaScript)
+├── vercel.json        # Vercel configuration
+├── .gitignore
+└── README.md
+```
+
+## Applications
+
+| Domain | Use case |
 |---|---|
-| Éducation | Un support original pour enseigner et réviser les design patterns |
-| Génie logiciel | Comprendre quand utiliser Adapter, Bridge, Composite, Decorator, Facade, Flyweight ou Proxy |
-| Révision d'examen | Mémoriser chaque patron grâce à une histoire |
+| Education | An original way to teach and revise design patterns |
+| Software engineering | Understand when to use Adapter, Bridge, Composite, Decorator, Facade, Flyweight or Proxy |
+| Exam revision | Memorise each pattern through a story instead of a definition |
+| Teaching | A ready-to-share support for GL and software design classes |
 
-## Déploiement
+## Troubleshooting
 
-Le site est en ligne sur **Vercel** : https://structure-city.vercel.app/
+<details>
+<summary><b>No sound</b></summary>
 
-Chaque `git push` sur la branche `main` redéploie automatiquement le site (si le dépôt est connecté à Vercel).
+- Check that **Sound** is switched on.
+- Browsers often block audio until you click on the page: click **Start the story** first.
+- Check your device volume and that the tab is not muted.
+
+</details>
+
+<details>
+<summary><b>Animations are slow or choppy</b></summary>
+
+- Close unnecessary tabs and background applications.
+- Use an up-to-date version of Chrome, Edge, Firefox or Safari.
+- Try fullscreen mode.
+
+</details>
+
+<details>
+<summary><b>Fullscreen does not work</b></summary>
+
+- Some browsers or embedded views block fullscreen. Open the site directly in a normal browser tab.
+
+</details>
 
 ## Roadmap
 
-- [ ] Ajouter une version anglaise
-- [ ] Ajouter un quiz de fin de parcours
-- [ ] Ajouter les patrons de création et de comportement
+- [ ] English version of the stories
+- [ ] End-of-journey quiz
+- [ ] Creational and behavioral patterns
+- [ ] Mobile layout improvements
 
-## Équipe
+## Team
 
-| Nom |
+| Name |
 |---|
 | Tasnim Elmehrabi ([GitHub](https://github.com/tass027)) |
 
-## Contribuer
+## Contributing
 
-1. Fork le dépôt.
-2. Crée une branche : `git checkout -b feature/ma-fonctionnalite`
-3. Commit : `git commit -m "Ajoute ma fonctionnalité"`
-4. Push : `git push origin feature/ma-fonctionnalite`
-5. Ouvre une Pull Request.
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit -m "Add your feature"`
+4. Push the branch: `git push origin feature/your-feature`
+5. Open a Pull Request.
+
+## Acknowledgments
+
+- The **GL & AGL** course, for the idea behind the project
+- The "Gang of Four" book *Design Patterns*, the reference for the 7 structural patterns
+- The Vercel team for free and simple hosting
 
 ## Contact
 
-Projet : [github.com/tass027/structure-city](https://github.com/tass027/structure-city) · Site : [structure-city.vercel.app](https://structure-city.vercel.app/)
-
----
-
-<div align="center">
-
-**Structure City : comprendre les patrons de structure, une histoire à la fois.**
-
-</div>
+Project: [github.com/tass027/structure-city](https://github.com/tass027/structure-city) · Live site: [structure-city.vercel.app](https://structure-city.vercel.app/) · Issues: [GitHub Issues](https://github.com/tass027/structure-city/issues)
