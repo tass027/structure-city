@@ -3,7 +3,7 @@
 <img src="assets/banner.png" alt="Structure City" width="100%">
 
 <br>
-²
+
 ![HTML5](https://img.shields.io/badge/HTML5-7c3aed?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-a855f7?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-d946ef?style=flat-square&logo=javascript&logoColor=white)
@@ -12,7 +12,7 @@
 
 **Learn the 7 structural design patterns through 7 everyday stories, one neighbourhood at a time.**
 
-[Overview](#overview) · [Screenshots](#screenshots) · [The 7 stories](#the-7-stories) · [How it works](#how-it-works) · [Installation](#installation) · [Applications](#applications) · [Team](#team)
+[Overview](#overview) · [Screenshots](#screenshots) · [The 7 stories](#the-7-stories) · [Cheat sheet](#pattern-cheat-sheet) · [How it works](#how-it-works) · [Under the hood](#under-the-hood) · [Installation](#installation) · [Applications](#applications) · [Team](#team)
 
 ### 👉 [Visit Structure City](https://structure-city.vercel.app/)
 
@@ -23,6 +23,8 @@
 ## Overview
 
 Structure City is an interactive, story-driven website built during the **GL & AGL** course. Each structural design pattern is told as a small everyday story (a travel charger, a restaurant waiter, a custom coffee...), so you remember the pattern because you remember its story, not because you memorised a definition.
+
+**What are structural patterns?** They are design patterns that organise classes and objects together to build a software structure that is more flexible, reusable and easy to maintain.
 
 **Problem.** Design patterns are usually taught through abstract definitions and UML diagrams, which makes them hard to remember and easy to confuse with each other.
 
@@ -83,6 +85,197 @@ Structure City is an interactive, story-driven website built during the **GL & A
 
 </div>
 
+## Pattern cheat sheet
+
+A quick reference for each pattern: its goal, its UML diagram, a software example and the one idea to remember.
+
+### 1. Adapter
+
+> **Lets incompatible interfaces work together.**
+
+```mermaid
+classDiagram
+    class Target {
+        +request()
+    }
+    class Adaptee {
+        +specificRequest()
+    }
+    class Adapter {
+        +request()
+    }
+    Target <|.. Adapter
+    Adapter --> Adaptee
+```
+
+- **Example:** adapt an old system to a new interface.
+- **Remember:** *Adapt an interface!*
+
+### 2. Bridge
+
+> **Separates an abstraction from its implementation so both can evolve independently.**
+
+```mermaid
+classDiagram
+    class Abstraction {
+        +operation()
+    }
+    class RefinedAbstraction {
+        +operation()
+    }
+    class Implementor {
+        +operationImpl()
+    }
+    class ConcreteImplementor {
+        +operationImpl()
+    }
+    Abstraction <|-- RefinedAbstraction
+    Abstraction o-- Implementor
+    Implementor <|-- ConcreteImplementor
+```
+
+- **Example:** support several types of databases (MySQL, PostgreSQL).
+- **Remember:** *Separate to evolve better!*
+
+### 3. Composite
+
+> **Organises objects in a tree.**
+
+```mermaid
+classDiagram
+    class Component {
+        +operation()
+    }
+    class Leaf {
+        +operation()
+    }
+    class Composite {
+        +add(c: Component)
+        +remove(c: Component)
+        +operation()
+    }
+    Component <|-- Leaf
+    Component <|-- Composite
+    Composite "0..*" o-- Component
+```
+
+- **Example:** a folder containing files and other folders.
+- **Remember:** *Treat the individual and the group the same way!*
+
+### 4. Decorator
+
+> **Adds functionality to an object without modifying its class.**
+
+```mermaid
+classDiagram
+    class Component {
+        +operation()
+    }
+    class ConcreteComponent {
+        +operation()
+    }
+    class Decorator {
+        +operation()
+    }
+    class ConcreteDecorator {
+        +operation()
+    }
+    Component <|-- ConcreteComponent
+    Component <|-- Decorator
+    Decorator o-- Component
+    Decorator <|-- ConcreteDecorator
+```
+
+- **Example:** add options to a coffee (milk, sugar...).
+- **Remember:** *Decorate, don't modify!*
+
+### 5. Facade
+
+> **Provides a simple interface to use a complex system.**
+
+```mermaid
+classDiagram
+    class Client
+    class Facade
+    class SubsystemA
+    class SubsystemB
+    class SubsystemC
+    Client --> Facade
+    Facade ..> SubsystemA
+    Facade ..> SubsystemB
+    Facade ..> SubsystemC
+```
+
+- **Example:** a "Start" button that launches several services.
+- **Remember:** *Simplify access!*
+
+### 6. Flyweight
+
+> **Reduces memory consumption by sharing similar objects.**
+
+```mermaid
+classDiagram
+    class FlyweightFactory {
+        +getFlyweight(key)
+    }
+    class Flyweight
+    class ConcreteFlyweight
+    class Client
+    FlyweightFactory --> Flyweight
+    Flyweight <|-- ConcreteFlyweight
+    Client ..> Flyweight
+```
+
+- **Example:** share the repeated characters in a text editor.
+- **Remember:** *Share to save!*
+
+### 7. Proxy
+
+> **Controls access to an object through an intermediary.**
+
+```mermaid
+classDiagram
+    class Subject {
+        +request()
+    }
+    class RealSubject {
+        +request()
+    }
+    class Proxy {
+        +request()
+    }
+    Subject <|-- RealSubject
+    Subject <|-- Proxy
+    Proxy --> RealSubject
+```
+
+- **Example:** access a heavy image through a proxy.
+- **Remember:** *Control access!*
+
+### Comparison table
+
+| Pattern | Main idea | Simple example | Keyword |
+|---|---|---|---|
+| Adapter | Convert an interface | Plug adapter | Adapt |
+| Bridge | Separate two dimensions | Shape + colour | Separate |
+| Composite | Group in a tree | Folder + files | Group |
+| Decorator | Add features | Coffee + options | Add |
+| Facade | Simplify a system | "Start" button | Simplify |
+| Flyweight | Share objects | Repeated letters | Save |
+| Proxy | Control access | Intermediary | Control |
+
+### How to choose the right pattern
+
+| If you... | Use |
+|---|---|
+| Have two incompatible interfaces | **Adapter** |
+| Have two dimensions to separate | **Bridge** |
+| Manage a tree structure | **Composite** |
+| Want to add features to an object | **Decorator** |
+| Want to simplify a complex system | **Facade** |
+| Have many similar objects | **Flyweight** |
+| Want to control access to an object | **Proxy** |
+
 ## How it works
 
 <div align="center">
@@ -108,6 +301,22 @@ Structure City is an interactive, story-driven website built during the **GL & A
 | Fullscreen API | Fullscreen mode |
 | Google Fonts | Bangers, Special Elite and Poppins |
 | [Vercel](https://vercel.com) | Hosting and continuous deployment |
+
+## Under the hood
+
+The whole site is a single `index.html` of about 500 lines, with no framework, no build step and no library. The only external resource is Google Fonts.
+
+| Aspect | How it is done |
+|---|---|
+| Zero assets | No image tag and no audio file: every illustration is SVG generated by JavaScript, and every sound is synthesised with the Web Audio API |
+| Data-driven chapters | Each chapter is a data object (story text, key idea, software example, scene, diagram model). One engine renders all 7 |
+| Computed diagrams | Nodes and edges are placed from a model, and each arrow is clipped to the border of the boxes it connects |
+| Reusable SVG helpers | Small generator functions (people, trees, boxes, arrows) build every scene |
+| Animation | CSS keyframes, `clip-path` wipes and `stroke-dashoffset` for lines that draw themselves, plus a confetti effect |
+| Accessibility | `prefers-reduced-motion` is respected, the narrator bubble is an `aria-live` region, chapter buttons have labels, and the whole story works with the keyboard |
+| Responsive | Layout adapts at 1000 px and 600 px |
+
+The Flyweight chapter practises what it teaches: its forest scene draws 14 trees from only 3 shared tree shapes, while a memory bar goes from "full" to "light".
 
 ## Installation
 
