@@ -7,11 +7,12 @@
 ![HTML5](https://img.shields.io/badge/HTML5-7c3aed?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-a855f7?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-d946ef?style=flat-square&logo=javascript&logoColor=white)
-![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-ec4899?style=flat-square&logo=vercel&logoColor=white)
+![SVG](https://img.shields.io/badge/Animated%20SVG-ec4899?style=flat-square&logo=svg&logoColor=white)
+![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-7c3aed?style=flat-square&logo=vercel&logoColor=white)
 
-**Learn the 7 structural design patterns by exploring a city, one story at a time.**
+**Learn the 7 structural design patterns through 7 everyday stories, one neighbourhood at a time.**
 
-[Overview](#overview) · [The 7 patterns](#the-7-structural-patterns) · [How it works](#how-it-works) · [Installation](#installation) · [Applications](#applications) · [Team](#team)
+[Overview](#overview) · [Screenshots](#screenshots) · [The 7 stories](#the-7-stories) · [How it works](#how-it-works) · [Installation](#installation) · [Applications](#applications) · [Team](#team)
 
 ### 👉 [Visit Structure City](https://structure-city.vercel.app/)
 
@@ -21,11 +22,44 @@
 
 ## Overview
 
-Structure City is an interactive, story-driven website built during the **GL & AGL** course. Each structural design pattern becomes a short story set in a city, so you remember the pattern because you remember its story, not because you memorised a definition.
+Structure City is an interactive, story-driven website built during the **GL & AGL** course. Each structural design pattern is told as a small everyday story (a travel charger, a restaurant waiter, a custom coffee...), so you remember the pattern because you remember its story, not because you memorised a definition.
 
 **Problem.** Design patterns are usually taught through abstract definitions and UML diagrams, which makes them hard to remember and easy to confuse with each other.
 
-**Solution.** A creative, narrative learning path: 7 stories for 7 patterns, with an animated intro, sound and a fullscreen mode. The site is written in French.
+**Solution.** A creative, narrative learning path with a guide, **Archi the architect**. In each chapter, an animated scene shows a problem, the scene transforms to show the pattern solving it, then the diagram draws itself. The site is written in French.
+
+### Features
+
+| Feature | Description |
+|---|---|
+| 7 neighbourhoods, 7 stories | One everyday story for each structural pattern |
+| 3 steps per chapter | The problem, the solution, then the diagram |
+| Animated scenes | SVG scenes that transform when the pattern is applied |
+| Archi the architect | A mascot who tells each story and explains the key idea |
+| Typewriter intro | An animated intro, with a "Skip the intro" button |
+| Recap page | "What to remember" cards, one for each pattern |
+| Keyboard navigation | Arrow keys or space bar to move forward and back |
+| Fullscreen and sound | Fullscreen mode and sound effects that can be switched on or off |
+
+## Screenshots
+
+<div align="center">
+
+<img src="assets/screenshot-intro.png" alt="Animated intro with the typewriter story" width="48%">
+<img src="assets/screenshot-map.png" alt="The 7 neighbourhoods of Structure City" width="48%">
+
+<img src="assets/screenshot-problem.png" alt="Chapter 1: the problem" width="48%">
+<img src="assets/screenshot-solution.png" alt="Chapter 1: the solution with the Adapter" width="48%">
+
+<img src="assets/screenshot-schema.png" alt="Chapter 1: the diagram and the key idea" width="48%">
+<img src="assets/screenshot-story-2.png" alt="Chapter 7: Flyweight, the video game forest" width="48%">
+
+<img src="assets/screenshot-story-3.png" alt="Chapter 4: Proxy, the director's secretary" width="48%">
+<img src="assets/screenshot-recap.png" alt="Recap page: what to remember" width="48%">
+
+</div>
+
+## The 7 stories
 
 <div align="center">
 
@@ -33,44 +67,21 @@ Structure City is an interactive, story-driven website built during the **GL & A
 
 </div>
 
-## Screenshots
-
-<div align="center">
-
-<img src="assets/screenshot-intro.png" alt="Structure City: animated intro" width="48%">
-<img src="assets/screenshot-story-1.png" alt="Structure City: a pattern story" width="48%">
-<img src="assets/screenshot-story-2.png" alt="Structure City: another pattern story" width="48%">
-<img src="assets/screenshot-fullscreen.png" alt="Structure City in fullscreen mode" width="48%">
-
-</div>
-
-### Features
-
-| Feature | Description |
-|---|---|
-| 7 stories | One short story for each structural pattern |
-| Animated intro | Sets the mood, with a "Skip the intro" button |
-| Fullscreen mode | Immersive experience in one click |
-| Sound | Ambient sound that can be switched on or off |
-| Zero install | Runs in the browser, a link is enough |
-
-## The 7 structural patterns
+| # | Pattern | Story | In one sentence |
+|---|---|---|---|
+| 1 | **Adapter** | The travel charger | Makes two incompatible interfaces work together without changing either |
+| 2 | **Facade** | The restaurant waiter | One simple entry point to a complex system |
+| 3 | **Decorator** | The custom coffee | Adds options to an object by wrapping it, layer after layer |
+| 4 | **Proxy** | The director's secretary | An intermediary in front of the real object to protect and control access |
+| 5 | **Composite** | The moving boxes | Treats a single element and a group of elements the same way (tree structure) |
+| 6 | **Bridge** | The remote controls | Separates two families that evolve independently and links them with a bridge |
+| 7 | **Flyweight** | The video game forest | Shares what is identical between thousands of objects to save memory |
 
 <div align="center">
 
 <img src="assets/patterns-grid.png" alt="The 7 structural patterns in diagrams" width="100%">
 
 </div>
-
-| Pattern | In one sentence |
-|---|---|
-| **Adapter** | Makes two incompatible interfaces work together |
-| **Bridge** | Separates an abstraction from its implementation so both can evolve independently |
-| **Composite** | Treats a single object and a group of objects the same way (tree structure) |
-| **Decorator** | Adds behavior to an object dynamically, without changing its class |
-| **Facade** | Provides a simple interface in front of a complex subsystem |
-| **Flyweight** | Shares the common parts of many objects to save memory |
-| **Proxy** | Stands in for another object to control access to it |
 
 ## How it works
 
@@ -80,17 +91,22 @@ Structure City is an interactive, story-driven website built during the **GL & A
 
 </div>
 
-1. Click **Start the story** on the home screen (or skip the intro).
-2. Follow the **7 stories**, one for each pattern.
-3. Remember each pattern through the story that illustrates it.
+1. Read the animated intro, or click **Skip the intro**.
+2. Pick a neighbourhood on the map, or start at chapter 1.
+3. In each chapter, go through the **3 steps**: **the problem**, **the solution**, **the diagram**.
+4. Finish on the **recap page** and click any card to replay its story.
 
 ### Technologies
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Page structure |
-| CSS3 | Styling and animations |
-| JavaScript | Story navigation, intro and sound |
+| CSS3 | Neon night theme, animations and layout |
+| JavaScript (vanilla) | Chapters, navigation, typewriter effect and transitions |
+| SVG | Animated scenes and self-drawing diagrams |
+| Web Audio API | Sound effects |
+| Fullscreen API | Fullscreen mode |
+| Google Fonts | Bangers, Special Elite and Poppins |
 | [Vercel](https://vercel.com) | Hosting and continuous deployment |
 
 ## Installation
@@ -106,20 +122,21 @@ git clone https://github.com/tass027/structure-city.git
 cd structure-city
 ```
 
-Then open `index.html` in your browser. No build step or dependencies are required.
+Then open `index.html` in your browser. No build step or dependencies are required. An internet connection is only needed to load the Google Fonts.
 
 ## Usage
 
 - Open the live site: https://structure-city.vercel.app/
-- Click **Start the story** to begin, or **Skip the intro** to go straight to the content.
-- Use the **Fullscreen** button for the best experience.
-- Toggle **Sound** on or off at any time.
+- Click **Start the story**, or **Skip the intro** to go straight to chapter 1.
+- Use the **← →** arrow keys (or the space bar) to move through the steps, or click the buttons.
+- Click the dots at the top to jump to any chapter.
+- Use **Fullscreen** for the best experience and toggle **Sound** on or off at any time.
 
 ## Project structure
 
 ```
 structure-city/
-├── assets/            # README graphics
+├── assets/            # README graphics and screenshots
 ├── index.html         # The whole website (HTML, CSS and JavaScript)
 ├── vercel.json        # Vercel configuration
 ├── .gitignore
@@ -131,7 +148,7 @@ structure-city/
 | Domain | Use case |
 |---|---|
 | Education | An original way to teach and revise design patterns |
-| Software engineering | Understand when to use Adapter, Bridge, Composite, Decorator, Facade, Flyweight or Proxy |
+| Software engineering | Understand when to use Adapter, Facade, Decorator, Proxy, Composite, Bridge or Flyweight |
 | Exam revision | Memorise each pattern through a story instead of a definition |
 | Teaching | A ready-to-share support for GL and software design classes |
 
@@ -147,11 +164,17 @@ structure-city/
 </details>
 
 <details>
+<summary><b>Fonts look different</b></summary>
+
+- The fonts are loaded from Google Fonts. Without an internet connection, the site falls back to system fonts.
+
+</details>
+
+<details>
 <summary><b>Animations are slow or choppy</b></summary>
 
 - Close unnecessary tabs and background applications.
 - Use an up-to-date version of Chrome, Edge, Firefox or Safari.
-- Try fullscreen mode.
 
 </details>
 
@@ -186,7 +209,7 @@ structure-city/
 ## Acknowledgments
 
 - The **GL & AGL** course, for the idea behind the project
-- The "Gang of Four" book *Design Patterns*, the reference for the 7 structural patterns
+- The "Gang of Four" book *Design Patterns*, the reference for the structural patterns
 - The Vercel team for free and simple hosting
 
 ## Contact
