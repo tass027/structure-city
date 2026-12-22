@@ -331,7 +331,7 @@ git clone https://github.com/tass027/structure-city.git
 cd structure-city
 ```
 
-Then open `index.html` in your browser. No build step or dependencies are required. An internet connection is only needed to load the Google Fonts.
+Then open `structure-city/index.html` in your browser. No build step or dependencies are required. An internet connection is only needed to load the Google Fonts.
 
 ## Usage
 
@@ -346,9 +346,10 @@ Then open `index.html` in your browser. No build step or dependencies are requir
 ```
 structure-city/
 ├── assets/            # README graphics and screenshots
-├── index.html         # The whole website (HTML, CSS and JavaScript)
-├── vercel.json        # Vercel configuration
-├── .gitignore
+├── structure-city/
+│   ├── index.html     # The whole website (HTML, CSS and JavaScript)
+│   ├── vercel.json    # Vercel configuration
+│   └── .gitignore
 └── README.md
 ```
 
